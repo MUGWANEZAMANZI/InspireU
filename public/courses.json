@@ -1,0 +1,354 @@
+{
+  "online_courses": [
+    {
+      "id": 1,
+      "category": "Leadership",
+      "course_name": "Authentic Leadership: Building Trust & Influence",
+      "course_length": "4 Weeks (20 hours)",
+      "teacher_name": "Dr. Eleanor Vance"
+    },
+    {
+      "id": 2,
+      "category": "Leadership",
+      "course_name": "Strategic Thinking and Decision Making",
+      "course_length": "6 Weeks (30 hours)",
+      "teacher_name": "Prof. Marcus Chen"
+    },
+    {
+      "id": 3,
+      "category": "Leadership",
+      "course_name": "Leading Through Change and Uncertainty",
+      "course_length": "3 Weeks (15 hours)",
+      "teacher_name": "Ava Sharma, MBA"
+    },
+    {
+      "id": 4,
+      "category": "Leadership",
+      "course_name": "Conflict Resolution and Team Dynamics",
+      "course_length": "5 Weeks (25 hours)",
+      "teacher_name": "James O'Connell"
+    },
+    {
+      "id": 5,
+      "category": "Leadership",
+      "course_name": "Emotional Intelligence for Leaders",
+      "course_length": "2 Weeks (10 hours)",
+      "teacher_name": "Dr. Ben Carter"
+    },
+    {
+      "id": 6,
+      "category": "Leadership",
+      "course_name": "Coaching and Mentoring Skills",
+      "course_length": "4 Weeks (18 hours)",
+      "teacher_name": "Sofia Rossi"
+    },
+    {
+      "id": 7,
+      "category": "Leadership",
+      "course_name": "Developing a Growth Mindset in Teams",
+      "course_length": "3 Weeks (12 hours)",
+      "teacher_name": "David Kim"
+    },
+    {
+      "id": 8,
+      "category": "Leadership",
+      "course_name": "Performance Management & Feedback",
+      "course_length": "4 Weeks (20 hours)",
+      "teacher_name": "Dr. Eleanor Vance"
+    },
+    {
+      "id": 9,
+      "category": "Leadership",
+      "course_name": "Global Leadership and Cultural Competency",
+      "course_length": "6 Weeks (35 hours)",
+      "teacher_name": "Prof. Anya Singh"
+    },
+    {
+      "id": 10,
+      "category": "Leadership",
+      "course_name": "Executive Presence and Communication",
+      "course_length": "4 Weeks (16 hours)",
+      "teacher_name": "Ava Sharma, MBA"
+    },
+    {
+      "id": 11,
+      "category": "Leadership",
+      "course_name": "Data-Driven Leadership",
+      "course_length": "5 Weeks (28 hours)",
+      "teacher_name": "Prof. Marcus Chen"
+    },
+    {
+      "id": 12,
+      "category": "Leadership",
+      "course_name": "Ethical Leadership in the Digital Age",
+      "course_length": "2 Weeks (10 hours)",
+      "teacher_name": "James O'Connell"
+    },
+    {
+      "id": 13,
+      "category": "Entrepreneurship",
+      "course_name": "Startup Idea Validation and Testing",
+      "course_length": "4 Weeks (20 hours)",
+      "teacher_name": "Sarah Lee"
+    },
+    {
+      "id": 14,
+      "category": "Entrepreneurship",
+      "course_name": "Business Model Canvas Workshop",
+      "course_length": "3 Weeks (15 hours)",
+      "teacher_name": "Mark Rodriguez"
+    },
+    {
+      "id": 15,
+      "category": "Entrepreneurship",
+      "course_name": "Venture Capital and Startup Funding",
+      "course_length": "6 Weeks (30 hours)",
+      "teacher_name": "Michael Ng, CFA"
+    },
+    {
+      "id": 16,
+      "category": "Entrepreneurship",
+      "course_name": "Financial Modeling for New Businesses",
+      "course_length": "5 Weeks (25 hours)",
+      "teacher_name": "Dr. Emily Hayes"
+    },
+    {
+      "id": 17,
+      "category": "Entrepreneurship",
+      "course_name": "Digital Marketing for Startups",
+      "course_length": "4 Weeks (22 hours)",
+      "teacher_name": "Chris Jordan"
+    },
+    {
+      "id": 18,
+      "category": "Entrepreneurship",
+      "course_name": "Legal Essentials for Entrepreneurs",
+      "course_length": "2 Weeks (10 hours)",
+      "teacher_name": "Atty. Jessica Sloan"
+    },
+    {
+      "id": 19,
+      "category": "Entrepreneurship",
+      "course_name": "Lean Startup Methodology",
+      "course_length": "4 Weeks (18 hours)",
+      "teacher_name": "Sarah Lee"
+    },
+    {
+      "id": 20,
+      "category": "Entrepreneurship",
+      "course_name": "Building and Scaling a Remote Team",
+      "course_length": "3 Weeks (14 hours)",
+      "teacher_name": "Mark Rodriguez"
+    },
+    {
+      "id": 21,
+      "category": "Entrepreneurship",
+      "course_name": "Product-Market Fit Strategy",
+      "course_length": "5 Weeks (25 hours)",
+      "teacher_name": "Chris Jordan"
+    },
+    {
+      "id": 22,
+      "category": "Entrepreneurship",
+      "course_name": "Mastering the Art of the Pitch Deck",
+      "course_length": "2 Weeks (8 hours)",
+      "teacher_name": "Michael Ng, CFA"
+    },
+    {
+      "id": 23,
+      "category": "Entrepreneurship",
+      "course_name": "Social Entrepreneurship: Impact & Profit",
+      "course_length": "6 Weeks (32 hours)",
+      "teacher_name": "Dr. Emily Hayes"
+    },
+    {
+      "id": 24,
+      "category": "Entrepreneurship",
+      "course_name": "E-commerce Business Launch",
+      "course_length": "4 Weeks (20 hours)",
+      "teacher_name": "Atty. Jessica Sloan"
+    },
+    {
+      "id": 25,
+      "category": "Coding and Data Structures",
+      "course_name": "Introduction to Python Programming",
+      "course_length": "8 Weeks (40 hours)",
+      "teacher_name": "Alex 'Code' Chen"
+    },
+    {
+      "id": 26,
+      "category": "Coding and Data Structures",
+      "course_name": "JavaScript: From Beginner to Intermediate",
+      "course_length": "10 Weeks (50 hours)",
+      "teacher_name": "Mia Rodriguez"
+    },
+    {
+      "id": 27,
+      "category": "Coding and Data Structures",
+      "course_name": "Advanced Data Structures in Java",
+      "course_length": "6 Weeks (30 hours)",
+      "teacher_name": "Dr. Samuel Okoro"
+    },
+    {
+      "id": 28,
+      "category": "Coding and Data Structures",
+      "course_name": "Algorithms: Sorting, Searching, and Graph",
+      "course_length": "8 Weeks (45 hours)",
+      "teacher_name": "Prof. Lisa Wong"
+    },
+    {
+      "id": 29,
+      "category": "Coding and Data Structures",
+      "course_name": "Relational Databases and SQL Mastery",
+      "course_length": "4 Weeks (20 hours)",
+      "teacher_name": "Alex 'Code' Chen"
+    },
+    {
+      "id": 30,
+      "category": "Coding and Data Structures",
+      "course_name": "Front-End Web Development with React",
+      "course_length": "12 Weeks (60 hours)",
+      "teacher_name": "Mia Rodriguez"
+    },
+    {
+      "id": 31,
+      "category": "Coding and Data Structures",
+      "course_name": "Object-Oriented Programming (OOP) Fundamentals",
+      "course_length": "5 Weeks (25 hours)",
+      "teacher_name": "Dr. Samuel Okoro"
+    },
+    {
+      "id": 32,
+      "category": "Coding and Data Structures",
+      "course_name": "Big O Notation and Algorithm Analysis",
+      "course_length": "3 Weeks (15 hours)",
+      "teacher_name": "Prof. Lisa Wong"
+    },
+    {
+      "id": 33,
+      "category": "Coding and Data Structures",
+      "course_name": "System Design for Software Engineers",
+      "course_length": "7 Weeks (35 hours)",
+      "teacher_name": "Alex 'Code' Chen"
+    },
+    {
+      "id": 34,
+      "category": "Coding and Data Structures",
+      "course_name": "Data Structures: Stacks, Queues, and Heaps",
+      "course_length": "4 Weeks (20 hours)",
+      "teacher_name": "Mia Rodriguez"
+    },
+    {
+      "id": 35,
+      "category": "Coding and Data Structures",
+      "course_name": "Python for Data Science and Visualization",
+      "course_length": "8 Weeks (40 hours)",
+      "teacher_name": "Dr. Samuel Okoro"
+    },
+    {
+      "id": 36,
+      "category": "Coding and Data Structures",
+      "course_name": "Introduction to Competitive Programming",
+      "course_length": "6 Weeks (30 hours)",
+      "teacher_name": "Prof. Lisa Wong"
+    },
+    {
+      "id": 37,
+      "category": "Coding and Data Structures",
+      "course_name": "Version Control with Git and GitHub",
+      "course_length": "2 Weeks (10 hours)",
+      "teacher_name": "Alex 'Code' Chen"
+    },
+    {
+      "id": 38,
+      "category": "Coding and Data Structures",
+      "course_name": "Advanced Dynamic Programming Techniques",
+      "course_length": "5 Weeks (25 hours)",
+      "teacher_name": "Dr. Samuel Okoro"
+    },
+    {
+      "id": 39,
+      "category": "Sales",
+      "course_name": "Foundations of B2B Sales",
+      "course_length": "4 Weeks (20 hours)",
+      "teacher_name": "Victor Morales"
+    },
+    {
+      "id": 40,
+      "category": "Sales",
+      "course_name": "Mastering the Cold Call and Prospecting",
+      "course_length": "3 Weeks (15 hours)",
+      "teacher_name": "Chloe Davis"
+    },
+    {
+      "id": 41,
+      "category": "Sales",
+      "course_name": "Sales Negotiation and Closing Techniques",
+      "course_length": "5 Weeks (25 hours)",
+      "teacher_name": "Victor Morales"
+    },
+    {
+      "id": 42,
+      "category": "Sales",
+      "course_name": "Customer Relationship Management (CRM) in Sales",
+      "course_length": "4 Weeks (18 hours)",
+      "teacher_name": "Chloe Davis"
+    },
+    {
+      "id": 43,
+      "category": "Sales",
+      "course_name": "Consultative Selling and Value Creation",
+      "course_length": "6 Weeks (30 hours)",
+      "teacher_name": "Victor Morales"
+    },
+    {
+      "id": 44,
+      "category": "Sales",
+      "course_name": "Inbound Sales Strategy",
+      "course_length": "3 Weeks (12 hours)",
+      "teacher_name": "Chloe Davis"
+    },
+    {
+      "id": 45,
+      "category": "Sales",
+      "course_name": "High-Impact Sales Presentations",
+      "course_length": "2 Weeks (10 hours)",
+      "teacher_name": "Victor Morales"
+    },
+    {
+      "id": 46,
+      "category": "Sales",
+      "course_name": "Understanding Buyer Psychology",
+      "course_length": "4 Weeks (20 hours)",
+      "teacher_name": "Chloe Davis"
+    },
+    {
+      "id": 47,
+      "category": "Sales",
+      "course_name": "SaaS Sales and Account Management",
+      "course_length": "5 Weeks (25 hours)",
+      "teacher_name": "Victor Morales"
+    },
+    {
+      "id": 48,
+      "category": "Sales",
+      "course_name": "Social Selling on LinkedIn",
+      "course_length": "2 Weeks (8 hours)",
+      "teacher_name": "Chloe Davis"
+    },
+    {
+      "id": 49,
+      "category": "Sales",
+      "course_name": "Sales Pipeline Management",
+      "course_length": "4 Weeks (20 hours)",
+      "teacher_name": "Victor Morales"
+    },
+    {
+      "id": 50,
+      "category": "Sales",
+      "course_name": "Overcoming Sales Objections",
+      "course_length": "3 Weeks (15 hours)",
+      "teacher_name": "Chloe Davis"
+    }
+  ]
+}
